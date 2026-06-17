@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAN — 作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260617b">
+</head>
+<body>
+  <canvas class="particle-bg" id="particle-bg" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a href="index.html" class="home-btn is-active">首页</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>你好，我是 <span class="highlight">[HAN]</span></h1>
+      <p class="intro">
+        UI 设计师，专注于极简美学与有温度的数字体验。
+        我相信好的设计，是克制与细节的平衡。
+      </p>
+    </section>
+
+    <section class="projects-showcase" aria-label="精选项目">
+      <p class="section-label">精选项目</p>
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="images/project-saas.svg" alt="ToB SaaS 工具界面设计预览" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__tag">ToB · SaaS</p>
+          <h2 class="project-card__title">ToB 的 SaaS 工具</h2>
+          <p class="project-card__desc">
+            为企业级数据协作平台重新设计核心工作台，梳理复杂信息架构，
+            以模块化组件提升操作效率，帮助 B 端用户在高密度界面中保持清晰与专注。
+          </p>
+        </div>
+      </article>
+
+      <article class="project-card project-card--reverse">
+        <div class="project-card__media">
+          <img src="images/project-illustration.svg" alt="插画设计作品预览" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__tag">插画 · 视觉</p>
+          <h2 class="project-card__title">插画设计</h2>
+          <p class="project-card__desc">
+            为生活方式品牌创作系列原创插画，以柔和色块与留白营造呼吸感，
+            统一应用于包装、社媒与线下物料，传递温暖而克制的品牌气质。
+          </p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="images/project-trail.svg" alt="越野跑全案设计预览" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__tag">全案 · 赛事</p>
+          <h2 class="project-card__title">越野跑全案设计</h2>
+          <p class="project-card__desc">
+            从赛事主视觉到参赛包、路标、奖牌与数字端报名页，完成越野跑赛事的视觉全案。
+            以山野绿与大地色为基调，兼顾野外辨识度与品牌统一性。
+          </p>
+        </div>
+      </article>
+
+      <article class="project-card project-card--reverse">
+        <div class="project-card__media">
+          <img src="images/project-exhibition.svg" alt="市场商业展览项目设计预览" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__tag">展览 · 商业</p>
+          <h2 class="project-card__title">市场商业展览项目设计</h2>
+          <p class="project-card__desc">
+            为科技品牌策划并设计大型商业展览空间视觉系统，涵盖展台立面、导视与互动屏界面。
+            在有限空间内构建沉浸式叙事动线，强化品牌记忆点。
+          </p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="images/project-brand.svg" alt="品牌官网视觉设计预览" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__tag">品牌 · 官网</p>
+          <h2 class="project-card__title">品牌官网视觉设计</h2>
+          <p class="project-card__desc">
+            为独立设计工作室打造品牌官网，以极简排版与精致间距呈现作品集与品牌理念。
+            响应式布局确保桌面与移动端均有一致的阅读体验。
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 HAN</p>
+  </footer>
+
+  <script src="main.js?v=20260617b"></script>
+</body>
+</html>
